@@ -1,0 +1,69 @@
+body{
+  background-color: #273f2f;
+}
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #00fa70;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+
+.inputGroup {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.inputGroup input:focus {
+  border-color: #080c0a;
+  box-shadow: 0 0 0 2px rgba(39, 174, 96, 0.2);
+}
+
+.inputGroup button {
+  padding: 0.75rem 1.25rem;
+  background-color: #000301;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.inputGroup button:hover {
+  background-color: #1ce473;
+}
+
+
+/* Адаптив */
+@media (max-width: 600px) {
+  .container {
+    padding: 0.5rem;
+  }
+
+  .inputGroup {
+    flex-direction: column;
+  }
+
+  .inputGroup button {
+    width: 100%;
+  }
+}
